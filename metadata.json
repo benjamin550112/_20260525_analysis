@@ -1,0 +1,6 @@
+{
+  "name": "AI 資料分析與洞察工具",
+  "description": "一個用於上傳CSV資料並利用AI進行數據分析的工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
